@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "arrakis:spice"
+    },
+    {
+      "item": "arrakis:spice"
+    },
+    {
+      "item": "arrakis:spice"
+    }
+  ],
+  "result": {
+    "item": "arrakis:melange"
+  }
+}
